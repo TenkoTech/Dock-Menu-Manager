@@ -1,0 +1,120 @@
+{
+  "id": "tenko.panel.dock",
+  "name": "Dock Menu Manager navigation",
+  "version": "0.4.2",
+  "description": "Arrange the Dock Menu Manager. Choose whether its menu list tab comes first or last, how menus are grouped, the details and tools on each menu row, which properties each menu's tab shows and in what order, whether they sit above or below its item tree, and the item tree's details. Tenko keeps every title and label, keeps Enabled on every menu and saves each property as it changes.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "dock"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Dock Menu Manager navigation",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "browse",
+          "options": [
+            {
+              "value": "browse",
+              "label": "Browse dashboards"
+            },
+            {
+              "value": "type",
+              "label": "Find a menu type"
+            },
+            {
+              "value": "all",
+              "label": "All shortcuts"
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "type": "select",
+          "label": "First shortcut",
+          "default": "layout",
+          "options": [
+            {
+              "value": "layout",
+              "label": "Follow the layout"
+            },
+            {
+              "value": "configs",
+              "label": "Menu list"
+            },
+            {
+              "value": "previous",
+              "label": "Previous"
+            },
+            {
+              "value": "next",
+              "label": "Next"
+            },
+            {
+              "value": "ring",
+              "label": "Ring"
+            },
+            {
+              "value": "linear",
+              "label": "Linear"
+            }
+          ]
+        },
+        {
+          "id": "toolbar",
+          "type": "select",
+          "label": "Toolbar",
+          "default": "full",
+          "options": [
+            {
+              "value": "full",
+              "label": "All shortcuts in the layout"
+            },
+            {
+              "value": "compact",
+              "label": "First two shortcuts"
+            },
+            {
+              "value": "system",
+              "label": "Tenko labels and icons"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "dock-menus",
+      "description": "Find the Dock Menu Manager and organize dock menus, entries and shortcuts.",
+      "keywords": [
+        "dock menu",
+        "dock menu manager",
+        "dock shortcuts",
+        "dock entries",
+        "dock layout"
+      ],
+      "domains": [
+        "settings",
+        "navigation"
+      ]
+    }
+  }
+}
