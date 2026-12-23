@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.panel.dock",
-  "tag": "v0.4.2",
+  "tag": "v0.4.3",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2226,
-      "sha256": "05c0ea5e3f243b0c5349355fa568463a95cab65170d4d36e9e7e70f5f58cce42"
+      "sha256": "095b16a04ce4cdc314e4f3033e0d7ca25408c256e378b67b31bd5d0d9bdef2f0"
     },
     {
       "path": "manifest.json",
-      "bytes": 3104,
-      "sha256": "08e90c293503a2f8386693e3f64d131baca504a569faa6fb00e8168ee231d3eb"
+      "bytes": 3270,
+      "sha256": "a30560f589f9123f4fb9de7215e78a67363df06fe0103777969d779c3a0d0acc"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -61,14 +61,14 @@
   ],
   "assets": [
     {
-      "path": "d01c0ce8aab19cce149c8835e3fcb48bb92fe13f4f895f2639e1222c9921930a.json",
-      "bytes": 31036,
-      "sha256": "d01c0ce8aab19cce149c8835e3fcb48bb92fe13f4f895f2639e1222c9921930a"
+      "path": "26a6041be253d5e4bd8e80781e11ea14adf8d677a02ba82abb409e111729a622.json",
+      "bytes": 31231,
+      "sha256": "26a6041be253d5e4bd8e80781e11ea14adf8d677a02ba82abb409e111729a622"
     },
     {
-      "path": "tenko.panel.dock-0.4.2.tar.gz",
-      "bytes": 70213,
-      "sha256": "6acc07f9a28109c6e7af0b20769552241e235f925e7e492b9c8c714e3082986d"
+      "path": "tenko.panel.dock-0.4.3.tar.gz",
+      "bytes": 70298,
+      "sha256": "2564d38473a549598070e24fcafe61493028d1c2d5e9706000eda87b23d50a13"
     }
   ]
 }

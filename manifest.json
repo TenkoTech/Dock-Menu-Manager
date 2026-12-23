@@ -1,9 +1,22 @@
 {
   "id": "tenko.panel.dock",
   "name": "Dock Menu Manager navigation",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Arrange the Dock Menu Manager. Choose whether its menu list tab comes first or last, how menus are grouped, the details and tools on each menu row, which properties each menu's tab shows and in what order, whether they sit above or below its item tree, and the item tree's details. Tenko keeps every title and label, keeps Enabled on every menu and saves each property as it changes.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "tools.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings"
+    ],
+    "optional": [
+      "undo"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
